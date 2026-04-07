@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Jenkins",
+    "role": "CEO at TechFlow",
+    "image": "https://picsum.photos/seed/sarah/200/200",
+    "content": "Bhupesh transformed our digital presence completely. The attention to detail and playful interactions made our site stand out in a crowded market."
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "role": "Product Lead at Apex",
+    "image": "https://picsum.photos/seed/michael/200/200",
+    "content": "Working with him was a game-changer. He understood our vision perfectly and delivered a product that felt incredibly human and approachable."
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "role": "Founder of ArtSpace",
+    "image": "https://picsum.photos/seed/emily/200/200",
+    "content": "The creativity and technical expertise shown in this project were outstanding. Highly recommended for anyone looking for a unique web experience."
+  }
+]

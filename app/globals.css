@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-patrick);
+  --font-heading: var(--font-kalam);
+}
+
+@layer utilities {
+  .text-fluid-h1 {
+    font-size: clamp(2.5rem, 5vw + 1rem, 5rem);
+  }
+  .text-fluid-h2 {
+    font-size: clamp(2rem, 4vw + 0.5rem, 4rem);
+  }
+  .text-fluid-body {
+    font-size: clamp(1rem, 1vw + 0.5rem, 1.25rem);
+  }
+}
+
+:root {
+  --background: #fdfbf7;
+  --foreground: #2d2d2d;
+  --card: #ffffff;
+  --border: #2d2d2d;
+  --primary: #2d2d2d;
+  --primary-foreground: #ffffff;
+  --muted: #e5e0d8;
+  --accent: #ff4d4d;
+  --secondary-accent: #2d5da1;
+  --post-it: #fff9c4;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background-image: radial-gradient(var(--muted) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+.wobbly {
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.wobbly-md {
+  border-radius: 15px 225px 15px 255px / 255px 15px 225px 15px;
+}
+
+.shadow-hard {
+  box-shadow: 4px 4px 0px 0px var(--border);
+}
+
+.shadow-hard-lg {
+  box-shadow: 8px 8px 0px 0px var(--border);
+}
+
+.shadow-hard-hover {
+  transition: all 0.1s ease-in-out;
+}
+
+.shadow-hard-hover:hover {
+  box-shadow: 2px 2px 0px 0px var(--border);
+  transform: translate(2px, 2px);
+}
+
+.shadow-hard-active:active {
+  box-shadow: 0px 0px 0px 0px var(--border);
+  transform: translate(4px, 4px);
+}
+
+.glass {
+  background: var(--background);
+  border-bottom: 2px dashed var(--border);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+  border-left: 2px dashed var(--border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  border: 2px solid var(--background);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}

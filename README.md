@@ -1,11 +1,31 @@
-<div align="center">
+# Bhupesh Bhatt's Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Hey there! 👋
 
-  <h1>Built with AI Studio</h2>
+This is my personal corner of the web. I built this portfolio because I wanted a space that actually felt like *me*—not just another cookie-cutter template. I'm a developer who loves building things from scratch, diving into documentation, and chasing down stack trace errors until the logic finally clicks.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+I've used a stack that allows for flexibility and performance:
 
-</div>
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) (with a custom "hand-drawn" design system)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+## Getting Started
+
+If you want to run this locally:
+
+1. Clone the repo.
+2. Install dependencies: `npm install`
+3. Run the dev server: `npm run dev`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Feedback
+
+If you have any thoughts, suggestions, or just want to chat about code, feel free to reach out! I'm always looking to learn and improve.
+
+---
+
+Built with passion, curiosity, and a lot of caffeine. ☕
